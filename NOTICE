@@ -1,0 +1,52 @@
+THIRD-PARTY NOTICES
+
+This software includes portions of source code from LiveCaptions-Translator.
+https://github.com/SakiRinn/LiveCaptions-Translator
+
+Copyright 2024 SakiRinn and other contributors
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+The full Apache License, Version 2.0, is included in the LICENSE file
+alongside this NOTICE in the executable distribution.
+
+MODIFIED DISTRIBUTION
+
+This distribution incorporates portions of the upstream project with local
+modifications and additions. It is a derivative distribution, not an official
+release by SakiRinn or the upstream contributors. Attribution to the upstream
+project does not imply its authors' endorsement of this distribution.
+
+OTHER COMPONENTS
+
+Other bundled libraries, runtimes, and model files are governed by their
+respective licenses. This notice covers the use of LiveCaptions-Translator
+code; it does not relicense those other components or replace their license
+texts, copyright notices, or attribution requirements. Refer to the license
+and notice files accompanying the respective components.
+
+This NOTICE is provided for informational and attribution purposes only
+and does not modify any applicable license terms.
+
+BUNDLED MODELS
+
+Cohere Transcribe 2 Nano Q8_0 GGUF: Apache-2.0; upstream Cohere/Cohere Labs,
+GGUF quantization published by handy-computer.
+transcribe.cpp 0.6.0: retain native licenses and Python binding metadata.
+Haidass Translate 143M Q8_0 GGUF: Apache-2.0; upstream DALabCommunity,
+GGUF quantization published by umeiko.
+Tencent Hy-MT3 1.8B Q4_K_M GGUF: Apache-2.0.
+Copyright (C) 2026 Tencent. All rights reserved.
+Weights are copied unchanged from their pinned downloaded artifacts.
+See thirdpart-licenses/MODEL-LICENSES.md, models.json and the accompanying
+license texts for sources, revisions, exact files and redistribution terms.

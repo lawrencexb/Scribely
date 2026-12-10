@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribely | 使用帮助 / Help</title>
+<style>
+:root{color-scheme:light;--ink:#17342f;--paper:#f5f2e9;--accent:#176f60}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:linear-gradient(135deg,var(--paper),#e5eeea);font:18px/1.75 Georgia,"Microsoft YaHei",serif}
+main{max-width:1050px;margin:auto;padding:42px 24px 70px}h1{font-size:44px;line-height:1.2;margin-bottom:12px}h2{margin-top:40px}a{color:var(--accent)}video{display:block;width:100%;background:#101b25;border-radius:12px}section{border-top:1px solid #bdcbc4;margin-top:32px}li{margin:12px 0}.en{color:#536b65;font-size:16px}code{overflow-wrap:anywhere}nav{display:flex;gap:24px;flex-wrap:wrap}p{max-width:850px}
+</style>
+<main>
+<p>SCRIBELY · HELP</p>
+<h1>从实时字幕到回放</h1>
+<p class="en">Live captions, translation and playback — a quick start.</p>
+<nav><a href="#tutorial">视频教程 / Video</a><a href="#start">快速开始 / Start</a><a href="#models">可选模型 / Models</a><a href="https://github.com/lawrencexb/Scribely/releases/latest">下载新版 / Releases</a></nav>
+<section id="tutorial"><h2>92 秒操作教程 / 92-second tutorial</h2>
+<video controls preload="metadata" poster="images/quickstart/poster.jpg" aria-label="Scribely bilingual tutorial">
+<source src="images/quickstart/scribely-tutorial.mp4" type="video/mp4">
+<a href="images/quickstart/scribely-tutorial.mp4">下载视频 / Download video</a>
+</video>
+<p>包含中英文操作说明及背景音乐，可离线观看。<span class="en">Bilingual instructions and music; no internet connection needed.</span></p></section>
+<section id="start"><h2>解压即可使用 / Extract and run</h2>
+<ol><li>解压基础绿色包，保留整个 <code>Scribely</code> 文件夹，双击 <code>Start.cmd</code>。<br><span class="en">Extract the portable ZIP and open Start.cmd. Keep all bundled folders.</span></li>
+<li>播放电脑中的语音，查看实时原文与译文。<br><span class="en">Play speech on your PC and follow the live captions and translations.</span></li>
+<li>使用圆形按钮录音、摄像机按钮录制窗口；结束后在 Saved Captions 中回放。<br><span class="en">Use the audio or camera button to record; review the result in Saved Captions.</span></li></ol>
+<p>.NET、Python、VC++、ASR 和 Haidass 已包含。Summary 默认未配置，使用摘要前需自行设置服务。Windows N 或精简版可能缺少媒体组件；ARM64 尚未验证。</p></section>
+<section id="models"><h2>可选 Hy-MT3 / Optional Hy-MT3</h2>
+<p>基础包已能离线识别和翻译。只有需要 Hy-MT3 时才下载模型 ZIP。关闭程序，将 ZIP 解压到基础包所在父目录，使两个 <code>Scribely</code> 文件夹合并；最终文件应为 <code>Scribely/LLM/models/Hy-MT3-1.8B-Q4_K_M.gguf</code>。重新打开程序，在设置中选择 Hy-MT3。</p>
+<p class="en">The base package works independently. To add Hy-MT3, close the app and extract the optional ZIP beside the existing Scribely folder. Select Hy-MT3 in Settings after restarting. No merge script is required.</p></section>
+<section><h2>项目与支持 / Project and support</h2><p><a href="https://github.com/lawrencexb/Scribely">项目主页 / Homepage</a> · <a href="https://github.com/lawrencexb/Scribely/issues">问题反馈 / Issues</a> · <a href="https://github.com/lawrencexb/Scribely/blob/main/.github/SUPPORT_CN.md">自愿支持 / Support</a></p></section>
+</main>
+</html>

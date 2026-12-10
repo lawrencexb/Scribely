@@ -1,0 +1,102 @@
+[
+  {
+    "start": 0,
+    "duration": 6,
+    "source": [
+      24,
+      30
+    ],
+    "title": "从实时字幕到回放",
+    "english": "CAPTURE. TRANSLATE. REPLAY."
+  },
+  {
+    "start": 6,
+    "duration": 10,
+    "source": [
+      4,
+      24
+    ],
+    "title": "播放声音，查看翻译",
+    "english": "01 / LIVE CAPTIONS"
+  },
+  {
+    "start": 16,
+    "duration": 9,
+    "source": [
+      39,
+      48
+    ],
+    "title": "把字幕放到画面上",
+    "english": "02 / FLOATING OVERLAY"
+  },
+  {
+    "start": 25,
+    "duration": 12,
+    "source": [
+      49,
+      85
+    ],
+    "title": "调整字幕的阅读体验",
+    "english": "03 / MAKE IT READABLE"
+  },
+  {
+    "start": 37,
+    "duration": 9,
+    "source": [
+      109,
+      118
+    ],
+    "title": "录下声音，方便复习",
+    "english": "04 / AUDIO RECORDING"
+  },
+  {
+    "start": 46,
+    "duration": 11,
+    "source": [
+      118,
+      129
+    ],
+    "title": "选择要录制的窗口",
+    "english": "05 / WINDOW RECORDING"
+  },
+  {
+    "start": 57,
+    "duration": 8,
+    "source": [
+      142,
+      150
+    ],
+    "title": "结束录制并保存",
+    "english": "06 / STOP AND SAVE"
+  },
+  {
+    "start": 65,
+    "duration": 9,
+    "source": [
+      150,
+      177
+    ],
+    "title": "用字幕定位回放",
+    "english": "07 / REVIEW A RECORDING"
+  },
+  {
+    "start": 74,
+    "duration": 12,
+    "source": [
+      178,
+      202
+    ],
+    "title": "打开独立视频播放器",
+    "english": "08 / VIDEO + TRANSCRIPT"
+  },
+  {
+    "start": 86,
+    "duration": 6,
+    "source": [
+      205,
+      211
+    ],
+    "title": "现在，自己试一遍",
+    "english": "YOUR TURN"
+  }
+]

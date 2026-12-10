@@ -1,0 +1,49 @@
+﻿1
+00:00:00,000 --> 00:00:06,000
+用一段视频，学会实时翻译、录制与字幕回放。
+Learn live translation, recording and caption-based playback.
+
+2
+00:00:06,000 --> 00:00:16,000
+播放有声内容，实时字幕页会逐步显示原文和译文。
+Play speech: source captions and translations appear in Live captions.
+
+3
+00:00:16,000 --> 00:00:25,000
+打开悬浮字幕，让原文和译文显示在正在观看的画面上。
+Open the overlay to display source text and translation over your video.
+
+4
+00:00:25,000 --> 00:00:37,000
+在 Overlay 页面调整字号、排列方式和背景透明度。
+In Overlay, adjust font size, caption arrangement and background opacity.
+
+5
+00:00:37,000 --> 00:00:46,000
+圆形按钮控制录音；结束后可在已保存字幕中回看。
+The round button controls audio recording; review it later in Saved Captions.
+
+6
+00:00:46,000 --> 00:00:57,000
+点击视频录制按钮，选择窗口，确认预览后开始录制。
+Click video recording, select a window, then confirm the preview to start.
+
+7
+00:00:57,000 --> 00:01:05,000
+再次点击录制按钮结束录制，等待保存完成提示。
+Click the recording button again to stop, then wait for the saved notification.
+
+8
+00:01:05,000 --> 00:01:14,000
+在 Saved Captions 选择记录，播放时查看同步高亮字幕。
+Select a recording in Saved Captions and follow the highlighted text during playback.
+
+9
+00:01:14,000 --> 00:01:26,000
+选择视频记录并点击 Pop out，在独立窗口中对照画面和字幕。
+Select a video and click Pop out to review the picture and transcript together.
+
+10
+00:01:26,000 --> 00:01:32,000
+试一试：录制一小段内容，再打开记录检查字幕同步。
+Try it: record a short clip, then replay it and check the synchronized captions.
