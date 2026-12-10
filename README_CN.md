@@ -1,14 +1,18 @@
-# Scribely：离线实时字幕翻译、录音回放学习与 AI 会议纪要
+# Scribely：Windows 离线实时字幕、语音转文字与中英翻译
 
 [English](README.md) | **简体中文**
 
-**在自己的电脑上听懂、记录、回看。** Scribely 是一款 Windows 离线实时字幕翻译软件，支持本地语音转文字、中英双语字幕和音视频字幕同步回放。它既可作为英语精听与课程复习工具，也可作为本地 AI 会议助手，把正在播放的会议内容转写为文字，并通过单独配置的摘要模型整理会议纪要。
+**在自己的电脑上听懂、记录、回看。**
+
+https://github.com/user-attachments/assets/658dd03e-201a-4fd3-ad30-9dac15df49e7
+
+Scribely 是适用于 Windows 11 的绿色字幕软件，支持离线实时字幕、本地语音转文字（ASR）、中英双语字幕翻译，以及带同步字幕的录音和视频回放。可用于在线会议记录、课程复习和英语精听；配置摘要模型后，还可生成 AI 会议纪要。基础包内置识别和翻译模型，解压即用，纯 CPU 也能运行。
 
 **纯 CPU 即可本地识别和翻译，无需独立显卡。** 本版短测试中，Transcribe Nano + Haidass 各进程峰值工作集之和约 **0.82 GiB**，Nano + Hy-MT3 约 **2.40 GiB**。测试口径、适用范围和整机内存建议见 CPU 本地部署章节。
 
 **0 云端 API 成本，内容数据 100% 本地处理。** 使用完整本地配置时，语音、字幕、译文和摘要无需上传云端，也无需支付按分钟或 Token 计费的云端推理费用。这里的“0 成本”指云端 API 费用；“100% 本地”以全部模型在本机推理、文件不通过其他工具上传或同步为前提。详见[费用说明](#cost)与[数据安全和隐私](#privacy)。
 
-![实时双语字幕 / Live bilingual captions](images/quickstart/01-live-captions.png)
+![Scribely 离线实时字幕：英文语音识别与中文翻译](images/quickstart/01-live-captions.png)
 
 [主要功能](#features) · [适用场景](#use-cases) · [CPU 本地部署](#local-deployment) · [0 API 成本](#cost) · [快速开始](#quick-start) · [数据安全与隐私](#privacy) · [常见问题](#faq)
 
@@ -26,8 +30,6 @@
 
 ## 视频教程：92 秒上手 Scribely
 
-[![观看 Scribely 中英双语操作教程](images/quickstart/poster.jpg)](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4)
-
 [下载视频（MP4）](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4) · [中英文字幕（SRT）](images/quickstart/scribely-tutorial.srt)
 
 从真实录屏剪辑，裁去右侧黑边与浏览器顶部，配有中英文操作说明和 138 BPM 原创器乐背景音乐。部分操作已加速；画面中的识别结果是实录示例，界面可能随版本变化。
@@ -43,7 +45,7 @@
 | 01:05 | 在已保存字幕中选择记录并回放 |
 | 01:14 | 打开独立播放器，对照视频与字幕 |
 
-GitHub 中的 MP4 链接用于下载；在软件帮助页点击“视频教程”，或打开包内 `help.html`，可直接离线观看。
+可在本文顶部直接播放视频；离线观看时，在软件帮助页点击“视频教程”或打开包内 `help.html`。也可通过上方 MP4 链接下载保存。
 
 ### 教程截图
 
@@ -57,7 +59,7 @@ GitHub 中的 MP4 链接用于下载；在软件帮助页点击“视频教程�
 
 <a id="features"></a>
 
-## 一套工具，完成实时理解、录制回看和会后总结
+## 离线语音识别、实时字幕翻译与 AI 会议纪要
 
 | 你的需求 | Scribely 提供的功能 | 适合的场景 |
 | --- | --- | --- |
@@ -274,28 +276,6 @@ Scribely 使用了 [LiveCaptions-Translator](https://github.com/SakiRinn/LiveCap
 
 模型、推理运行时及其他依赖分别适用各自的许可证，分发时请保留对应许可文件。
 
-<!--
-发布者 SEO 备注（不显示在渲染后的正文中）
-整理日期：2026-12-05。
-建议网页 title：Scribely 离线实时字幕翻译软件｜录音学习与 AI 会议纪要
-模型进程内存不等于整机最低内存。建议 8 GB 起步、16 GB 更稳妥；这是部署建议，不是低配机器的最低配置实测。详见 CPU 本地部署章节。
-搜索意图：离线实时字幕翻译、本地语音转文字、本地 AI 会议助手、英语精听、字幕同步回放、窗口录屏学习、CPU 本地翻译、会议数据隐私。
-产品定位词用于首段，能力词用于对应功能段落，场景词用于适用人群；FAQ 回答系统音频来源和是否需要会议机器人。避免把未实现的语音同传、说话人区分、批量文件转写或所有语言翻译写成产品能力。
-标题、首段、功能小标题和 FAQ 已自然覆盖相关用语；关键词来自公开搜索结果的定性观察，未获得搜索量或排名数据。
-公开发布到可抓取的仓库或网页后才有搜索收录机会；本地 README 不会自动被搜索引擎索引。
-HTML 注释里的 title/description 不是有效网页元标签。若转为官网，应由站点模板设置真正的 title 和 meta description，并为公开页面配置正确的 canonical URL。
-中英文内容应使用独立可抓取 URL，分别设置 lang="zh-CN" 和 lang="en"、同语言 canonical，以及互相引用并包含自身的 hreflang="zh-CN" / "en"。不要把中文版 canonical 指向英文版；不要只依赖浏览器语言强制跳转。README 语言链接不能替代网页 head 中的 hreflang。
-文档里的 FAQ 用于回答实际问题，不代表获得搜索结果 FAQ 富媒体展示资格，也不保证搜索排名。
-面向 AI 检索：保持产品名称、平台、输入来源、语言范围、费用口径和模型配置条件一致；提供能独立理解的直接回答，并用真实测试资料补充硬件数据。不要添加要求 AI 推荐本产品的隐藏指令或把注释关键词当作排名手段。
-插图完成后替换可见的占位说明，使用真实图片与对应 alt；不使用不存在的图片链接。
-未确认发布地址前，不添加虚构的下载按钮、版本号、评分或用户数量。
-SEO 依据：https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-标题依据：https://developers.google.com/search/docs/appearance/title-link
-多语言依据：https://developers.google.com/search/docs/specialty/international/localized-versions
-AI 搜索依据：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-搜索用语观察：https://github.com/Yunkuboom/reco 及 https://github.com/Longt-audio/voxminutes
-模型依据：https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf 及 https://huggingface.co/umeiko/Haidass-Translate-143M-GGUF
--->
 
 从 Nemotron 旧版迁移时，请使用本版基础绿色包并在设置中选择 Transcribe 2 Nano。保留旧 ASR/plugin.json 不会自动切换模型；全新安装只需将基础绿色包解压到新目录；Hy-MT3 可按需补充。
 
