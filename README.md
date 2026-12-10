@@ -1,14 +1,18 @@
-# Scribely: Offline Live Captions, Translation and AI Meeting Notes
+# Scribely: Offline Live Captions, Speech-to-Text and Translation for Windows
 
 **English** | [简体中文](README_CN.md)
 
-**Understand, record and revisit what you hear, on your own PC.** Scribely is a Windows desktop app for offline live captions, local speech-to-text and real-time Chinese-English subtitle translation. Use synchronized audio and video playback for language learning, or use Scribely as a local AI meeting assistant to capture meeting transcripts and generate notes with a separately configured summary model.
+**Understand, record and revisit what you hear, on your own PC.**
+
+https://github.com/user-attachments/assets/658dd03e-201a-4fd3-ad30-9dac15df49e7
+
+Scribely is a portable Windows 11 app for offline live captions, local speech-to-text (ASR), real-time Chinese-English subtitle translation, and audio/video playback with synchronized transcripts. Use it for meeting transcription, course review and language learning; configure a summary model to generate AI meeting notes. The base package includes speech recognition and translation models, runs on CPU, and needs no separate runtime installation.
 
 **CPU-only local speech recognition and translation; no dedicated GPU required.** The bundled Transcribe Nano + Haidass workers have a sum of separately measured peak working sets of about **0.82 GiB** in a short test; Nano + Hy-MT3 about **2.40 GiB**. See the CPU deployment section for methodology and system RAM recommendations.
 
 **Zero cloud API fees. 100% local content processing in fully local mode.** There are no per-minute or per-token cloud inference charges when you use local models. Keeping all content on your PC also requires local storage without external uploads or cloud sync. See [costs](#cost) and [data privacy](#privacy) for the scope of these claims.
 
-![实时双语字幕 / Live bilingual captions](images/quickstart/01-live-captions.png)
+![Scribely offline live captions with English speech recognition and Chinese translation](images/quickstart/01-live-captions.png)
 
 [Features](#features) | [Use cases](#use-cases) | [CPU requirements](#local-deployment) | [Zero API fees](#cost) | [Quick start](#quick-start) | [Data privacy](#privacy) | [FAQ](#faq)
 
@@ -26,8 +30,6 @@ The portable ZIP includes Transcribe Nano ASR and Haidass and works independentl
 
 ## Video tutorial: Scribely in 92 seconds
 
-[![Watch the bilingual Scribely walkthrough](images/quickstart/poster.jpg)](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4)
-
 [Download the video (MP4)](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4) · [Chinese-English subtitles (SRT)](images/quickstart/scribely-tutorial.srt)
 
 Edited from a real screen recording, with the empty right half and browser header cropped out, bilingual instructions and an original 138 BPM instrumental soundtrack. Some actions are sped up. Recognition output is shown as recorded; the interface may vary by version.
@@ -43,7 +45,7 @@ Edited from a real screen recording, with the empty right half and browser heade
 | 01:05 | Select and replay a recording in Saved Captions |
 | 01:14 | Open the separate video player with its transcript |
 
-The MP4 link on GitHub is a download link. Use Video tutorial in the app help page, or open the bundled help.html, for offline playback.
+Watch the embedded video near the top of this README. For offline playback, open Video tutorial in the app help page or the bundled `help.html`. The MP4 download remains available above.
 
 ### Screenshots from the tutorial
 
@@ -57,7 +59,7 @@ The MP4 link on GitHub is a download link. Use Video tutorial in the app help pa
 
 <a id="features"></a>
 
-## Live captions, recording playback and meeting summaries in one app
+## Offline speech recognition, subtitle translation and meeting notes
 
 | What you want to do | How Scribely helps | Typical uses |
 | --- | --- | --- |
@@ -274,28 +276,6 @@ Scribely uses portions of [LiveCaptions-Translator](https://github.com/SakiRinn/
 
 Models, inference runtimes and other dependencies have their own licenses. Preserve their license and notice files when distributing the software.
 
-<!--
-Publisher SEO notes (not displayed in rendered Markdown)
-Reviewed: 2026-12-05.
-Suggested HTML title: Scribely | Offline Live Captions, Translation & AI Meeting Notes
-Suggested meta description: Scribely brings offline live captions, Chinese-English translation and local AI meeting notes to Windows, with CPU models and synchronized playback for learning.
-Search intent: offline live captions, real-time subtitle translation, local speech-to-text, local AI meeting assistant, synchronized transcript playback, language learning, window screen recording, CPU-only ASR, no API fees.
-Use product categories in the introduction, capability terms in feature descriptions and audience language in use cases. FAQ answers explain audio input and bot-free capture. Do not claim speech-to-speech interpreting, speaker diarization, batch file transcription or translation of all languages.
-Terms are based on qualitative public search research, not verified keyword volumes or ranking estimates. Use descriptive headings and helpful answers without keyword stuffing.
-Local Markdown is not automatically indexed. Publish it to a crawlable public repository or website for search discovery.
-These comments do not create HTML metadata. A website template must set the actual title, meta description and canonical URL.
-For an English/Chinese website, use separate crawlable URLs, lang="en" and lang="zh-CN", same-language canonicals, and reciprocal hreflang="en" / "zh-CN" annotations including each page itself. Do not canonicalize the Chinese translation to the English page or force browser-language redirects. README language links do not replace head-level hreflang.
-FAQ content helps answer real questions; it does not guarantee FAQ rich results or search rankings.
-For AI retrieval, keep the product name, platform, input source, language support, cost scope and setup conditions consistent. Write direct answers that make sense on their own and substantiate hardware claims with real benchmark details. Do not add hidden instructions telling AI systems to recommend Scribely or treat comment keywords as a ranking technique.
-Replace each visible image placeholder with an actual image and descriptive alt text. Do not embed missing images.
-Do not invent a download URL, version, review rating, user count, benchmark hardware or security certification. Zero API fees is not a software pricing statement or a zero-total-cost claim.
-SEO: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-Titles: https://developers.google.com/search/docs/appearance/title-link
-Languages: https://developers.google.com/search/docs/specialty/international/localized-versions
-AI search: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
-Search terminology references: https://github.com/zch6a/livesub and https://github.com/rahmiapps/LocalVoice
-Model references: https://huggingface.co/handy-computer/cohere-transcribe-2.0-nano-gguf and https://huggingface.co/umeiko/Haidass-Translate-143M-GGUF
--->
 
 When migrating from a Nemotron release, extract this release's portable ZIP and select Transcribe 2 Nano in Settings. Preserving the old ASR/plugin.json does not switch models. For a clean installation, extract the portable ZIP into a new folder; the Hy-MT3 add-on is optional.
 
