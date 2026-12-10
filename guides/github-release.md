@@ -47,9 +47,9 @@
 ./scripts/Publish-GitHubRelease.ps1 -ReleaseDirectory D:\scribely\Release
 ```
 
-脚本核验大小和 SHA256，在独立克隆中提交发布目录的文档到目标仓库 main，然后创建草稿、上传附件并校验 GitHub 返回的 SHA256，最后正式发布并设置为 Latest。默认目录为 `D:\scribely\Release`，所以可直接运行脚本。加 `-Draft` 可只上传草稿。上传失败可重新运行；已正式发布的版本拒绝覆盖，下次先打包生成新版本。脚本不会更改仓库公开/私有状态，也不会推送开发仓库的上游。
+脚本核验大小和 SHA256，通过 GitHub API 提交发布目录的文档到目标仓库 main，然后创建草稿、上传附件并校验 GitHub 返回的 SHA256，最后正式发布并设置为 Latest。默认目录为 `D:\scribely\Release`，所以可直接运行脚本。加 `-Draft` 可只上传草稿。上传失败可重新运行；已正式发布的版本拒绝覆盖，下次先打包生成新版本。脚本不会更改仓库公开/私有状态，也不会推送开发仓库的上游。
 
-仓库内也提供手动 Actions 工作流 “Publish prepared release”：先上传草稿附件，再在 Actions 中输入标签运行。默认只验证并更新说明；明确勾选 publish 才正式发布。它不会尝试从云端访问你电脑的 D 盘。
+开发仓库内也提供手动 Actions 工作流 “Publish prepared release”：先上传草稿附件，再在 Actions 中输入标签运行。默认只验证并更新说明；明确勾选 publish 才正式发布。它不会尝试从云端访问你电脑的 D 盘。本地发布脚本跳过 `.github/workflows`；如需使用 Actions，可使用拥有 workflow 权限的凭据另行上传工作流，本地一键发布不需要此权限。
 
 ## 6. 图片和视频
 
