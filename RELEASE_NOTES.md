@@ -1,8 +1,18 @@
-# Scribely v1.0.13
+# Scribely — Windows v1.0.17 & macOS v1.0.0
 
 [English](#english) | [中文](#中文)
 
 ## English
+
+### macOS v1.0.0 · Apple Silicon · macOS 14+
+
+- Application · [Scribely-1.0.0-arm64.dmg](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-arm64.dmg) · 643.5 MiB
+- Translation (optional) · [Scribely-1.0.0-Hy-MT3.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Hy-MT3.zip) · 1,261.4 MiB
+- Dubbing (optional) · [Scribely-1.0.0-Qwen3-TTS.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Qwen3-TTS.zip) · 1,369.9 MiB
+
+Drag Scribely to Applications. Import each optional ZIP intact in Settings → Model Setup. [macOS installation and permissions](https://github.com/lawrencexb/Scribely/blob/v1.0.17/guides/macos_readme.md)
+
+### Windows v1.0.17 · Windows 11 x64
 
 Portable for Intel and AMD Windows 11 x64 PCs.
 
@@ -10,8 +20,9 @@ Portable for Intel and AMD Windows 11 x64 PCs.
 
 | File | Size | Contents |
 | --- | ---: | --- |
-| [Scribely-1.0.13-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-win-x64-portable.zip) | 804.7 MiB | Required: application, runtimes, Transcribe Nano ASR and Haidass translation model |
-| [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-hymt3-model.zip) | 1,259.8 MiB | Optional: Hy-MT3 1.8B translation model; the base package works without it |
+| [Scribely-1.0.17-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-win-x64-portable.zip) | 835.7 MiB | Required: application, runtimes, Transcribe Nano ASR and Haidass translation model |
+| [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.13-hymt3-model.zip) | 1,259.8 MiB | Optional: Hy-MT3 1.8B translation model; the base package works without it |
+| [Scribely-1.0.17-tts-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-tts-model.zip) | 1,367.1 MiB | Optional Qwen3 TTS voice model |
 
 ### Getting started
 
@@ -20,6 +31,9 @@ Portable for Intel and AMD Windows 11 x64 PCs.
 3. The application, .NET, Python, VC++ runtimes, ASR and Haidass models are included. No separate runtime installation or package-merging script is needed.
 
 The base package supports local speech recognition and translation on its own.
+
+### Optional Qwen3 TTS
+Extract the single TTS ZIP over the portable installation, merging the Scribely folders. This build uses local Q4_K_M weights requantized from Q8_0 and a Q8_0 projector.
 
 ### Optional Hy-MT3 model
 
@@ -31,7 +45,9 @@ The optional ZIP contains no personal settings and does not replace application 
 
 ### What's new
 
-- Two standard ZIPs: an independently usable portable package and an optional Hy-MT3 model package, each below GitHub's 2 GiB asset limit.
+- Write multilingual notes and paste them directly into a selected app window.
+- Optional Qwen3 TTS dubbing and a launcher that keeps application DLLs under lib/app.
+
 - VC++ DLLs are bundled beside native programs and checked automatically; CPU and Vulkan runtimes are retained.
 - Removed the first-launch introduction popup. New installations leave Summary API URL, key and model empty while retaining the built-in prompt.
 - Added a 92-second bilingual tutorial, offline help and screenshots; corrected help links and GitHub image rendering.
@@ -39,10 +55,10 @@ The optional ZIP contains no personal settings and does not replace application 
 
 ### Tutorial
 
-[Download the MP4 tutorial](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4)
+[Watch on YouTube](https://youtu.be/bqUe28QWlN0) · [Download the MP4 tutorial](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/scribely-tutorial.mp4)
 · [Illustrated guide](https://github.com/lawrencexb/Scribely/blob/main/README.md)
 
-Open the bundled `help.html` to play the video offline. A GitHub download link does not imply an embedded README player.
+Open the bundled `help.html` to play the video offline.
 
 ### Upgrading and compatibility
 
@@ -62,14 +78,25 @@ GitHub's automatically generated Source code ZIP is a repository snapshot, not a
 
 ## 中文
 
+### macOS v1.0.0 · Apple Silicon · macOS 14+
+
+- 主程序 · [Scribely-1.0.0-arm64.dmg](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-arm64.dmg) · 643.5 MiB
+- 翻译模型（可选） · [Scribely-1.0.0-Hy-MT3.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Hy-MT3.zip) · 1,261.4 MiB
+- 配音模型（可选） · [Scribely-1.0.0-Qwen3-TTS.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Qwen3-TTS.zip) · 1,369.9 MiB
+
+将 Scribely 拖入“应用程序”。模型 ZIP 无需解压，请在“设置 → 模型安装”中逐个导入。 [macOS 安装与权限说明](https://github.com/lawrencexb/Scribely/blob/v1.0.17/guides/macos_readme.md)
+
+### Windows v1.0.17 · Windows 11 x64
+
 适用于 Intel 和 AMD 电脑的 Windows 11 x64 绿色版。
 
 ### 下载
 
 | 文件 | 大小 | 内容 |
 | --- | ---: | --- |
-| [Scribely-1.0.13-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-win-x64-portable.zip) | 804.7 MiB | 必需：程序、全部运行库、Transcribe Nano ASR、Haidass 翻译模型 |
-| [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-hymt3-model.zip) | 1,259.8 MiB | 可选：Hy-MT3 1.8B 翻译模型；不影响基础包独立运行 |
+| [Scribely-1.0.17-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-win-x64-portable.zip) | 835.7 MiB | 必需：程序、全部运行库、Transcribe Nano ASR、Haidass 翻译模型 |
+| [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.13-hymt3-model.zip) | 1,259.8 MiB | 可选：Hy-MT3 1.8B 翻译模型；不影响基础包独立运行 |
+| [Scribely-1.0.17-tts-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-tts-model.zip) | 1,367.1 MiB | 可选 Qwen3 TTS 配音模型 |
 
 ### 首次使用：只下载基础绿色包
 
@@ -78,6 +105,9 @@ GitHub's automatically generated Source code ZIP is a repository snapshot, not a
 3. 程序、.NET、Python、VC++ 运行库、ASR 和 Haidass 模型均已包含，无需另装环境或合并包。
 
 基础包已支持本地语音识别和翻译，可独立使用。
+
+### 可选 Qwen3 TTS 配音模型
+将单个 TTS ZIP 解压到主包所在位置，合并 Scribely 文件夹。本版使用从 Q8_0 本地二次量化的 Q4_K_M 主模型和 Q8_0 配套文件。
 
 ### 可选 Hy-MT3 模型
 
@@ -92,7 +122,9 @@ GitHub's automatically generated Source code ZIP is a repository snapshot, not a
 
 ### 更新内容
 
-- 两个普通 ZIP：独立可用的基础绿色包 + 可选 Hy-MT3 模型，均小于 GitHub 2 GiB 附件上限。
+- 在多语言笔记本中记下内容，并直接粘贴到选定的应用窗口。
+- 安装可选的 Qwen3 TTS 模型后，可为视频生成配音。
+
 - 补齐各原生程序旁的 VC++ DLL，并自动检查本地依赖；保留 CPU/Vulkan 运行库。
 - 取消首次启动说明弹窗；新安装的 Summary 地址、密钥、模型为空，仅保留内置提示词。
 - 新增 92 秒双语教程、离线帮助及截图；帮助链接和 GitHub 图片显示已修正。
@@ -100,10 +132,10 @@ GitHub's automatically generated Source code ZIP is a repository snapshot, not a
 
 ### 教程
 
-[下载 MP4 教程](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4)
+[在 YouTube 观看](https://youtu.be/bqUe28QWlN0) · [下载 MP4 教程](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/scribely-tutorial.mp4)
 · [图文与视频说明](https://github.com/lawrencexb/Scribely/blob/main/README_CN.md)
 
-包内打开 `help.html` 可直接播放离线教程；GitHub 的下载链接不等于 README 内嵌播放器。
+包内打开 `help.html` 可直接播放离线教程。
 
 ### 升级与兼容性
 

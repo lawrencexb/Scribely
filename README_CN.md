@@ -1,10 +1,26 @@
-# Scribely：Windows 离线实时字幕、语音转文字与中英翻译
+# Scribely · Windows & macOS
 
-[English](README.md) | **简体中文**
+[English](README.md) | **简体中文** · [Release notes / 发布说明](RELEASE_NOTES.md)
+
+### Windows v1.0.17 · Windows 11 x64
+
+- 主程序 · [Scribely-1.0.17-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-win-x64-portable.zip) · 835.7 MiB
+- 翻译模型（可选） · [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.13-hymt3-model.zip) · 1,259.8 MiB
+- 配音模型（可选） · [Scribely-1.0.17-tts-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-tts-model.zip) · 1,367.1 MiB
+
+### macOS v1.0.0 · Apple Silicon · macOS 14+
+
+- 主程序 · [Scribely-1.0.0-arm64.dmg](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-arm64.dmg) · 643.5 MiB
+- 翻译模型（可选） · [Scribely-1.0.0-Hy-MT3.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Hy-MT3.zip) · 1,261.4 MiB
+- 配音模型（可选） · [Scribely-1.0.0-Qwen3-TTS.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Qwen3-TTS.zip) · 1,369.9 MiB
+
+将 Scribely 拖入“应用程序”。模型 ZIP 无需解压，请在“设置 → 模型安装”中逐个导入。 [macOS 安装与权限说明](guides/macos_readme.md)
+
+## Windows 使用指南
 
 **在自己的电脑上听懂、记录、回看。**
 
-https://github.com/user-attachments/assets/658dd03e-201a-4fd3-ad30-9dac15df49e7
+[![在 YouTube 上观看教程](images/quickstart/poster.jpg)](https://youtu.be/bqUe28QWlN0)
 
 Scribely 是适用于 Windows 11 的绿色字幕软件，支持离线实时字幕、本地语音转文字（ASR）、中英双语字幕翻译，以及带同步字幕的录音和视频回放。可用于在线会议记录、课程复习和英语精听；配置摘要模型后，还可生成 AI 会议纪要。基础包内置识别和翻译模型，解压即用，纯 CPU 也能运行。
 
@@ -30,7 +46,7 @@ Scribely 是适用于 Windows 11 的绿色字幕软件，支持离线实时字�
 
 ## 视频教程：92 秒上手 Scribely
 
-[下载视频（MP4）](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4) · [中英文字幕（SRT）](images/quickstart/scribely-tutorial.srt)
+[在 YouTube 上观看教程](https://youtu.be/bqUe28QWlN0) · [中英文字幕（SRT）](images/quickstart/scribely-tutorial.srt)
 
 从真实录屏剪辑，裁去右侧黑边与浏览器顶部，配有中英文操作说明和 138 BPM 原创器乐背景音乐。部分操作已加速；画面中的识别结果是实录示例，界面可能随版本变化。
 
@@ -45,7 +61,7 @@ Scribely 是适用于 Windows 11 的绿色字幕软件，支持离线实时字�
 | 01:05 | 在已保存字幕中选择记录并回放 |
 | 01:14 | 打开独立播放器，对照视频与字幕 |
 
-可在本文顶部直接播放视频；离线观看时，在软件帮助页点击“视频教程”或打开包内 `help.html`。也可通过上方 MP4 链接下载保存。
+离线观看时，在软件帮助页点击“视频教程”或打开包内 `help.html`。
 
 ### 教程截图
 
@@ -110,6 +126,14 @@ Scribely 直接识别电脑正在播放的系统声音，将语音持续转写�
 窗口录制适合保留屏幕画面，但系统声音可能同时包含其他应用的音频；受保护的视频内容可能无法录制。建议录制前查看预览，关闭不需要的声音来源。
 
 ![视频与字幕 / Video and transcript](images/quickstart/06-video-playback.png)
+
+### 多语言笔记本
+
+用自己习惯的语言记笔记。需要把笔记发到其他应用时，选中要接收文字的窗口，就能从笔记本直接把内容粘贴过去。
+
+### 给视频添加语音配音
+
+先把可选的 Qwen3 TTS 配音模型包解压到绿色版所在位置，合并两个 `Scribely` 文件夹。打开录制视频的配音工具，选择配音语言和声音，试听效果后即可生成配音视频。
 
 ### AI 会议纪要与摘要总结：从字幕记录提取讨论重点和行动项
 
@@ -278,13 +302,3 @@ Scribely 使用了 [LiveCaptions-Translator](https://github.com/SakiRinn/LiveCap
 
 
 从 Nemotron 旧版迁移时，请使用本版基础绿色包并在设置中选择 Transcribe 2 Nano。保留旧 ASR/plugin.json 不会自动切换模型；全新安装只需将基础绿色包解压到新目录；Hy-MT3 可按需补充。
-
-
-## 下载与安装
-
-[GitHub Releases](https://github.com/lawrencexb/Scribely/releases/latest) · [发布说明 / Release notes](RELEASE_NOTES.md)
-
-- [基础绿色包：解压即用](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-win-x64-portable.zip) — 804.7 MiB
-- [可选 Hy-MT3 模型](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-hymt3-model.zip) — 1,259.8 MiB
-
-只下载基础绿色包即可使用。Hy-MT3 可按需补充，无需运行合并脚本。

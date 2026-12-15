@@ -1,7 +1,20 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.17",
   "platform": "win-x64",
   "components": {
+    "tts": {
+      "repository": "ggml-org/Qwen3-TTS-12Hz-1.7B-Base-GGUF",
+      "files": {
+        "mmproj-Qwen3-TTS-12Hz-1.7B-Base-Q8_0.gguf": "6fd65188839bcd6ecc91b277ad471e22a0edfada4699a0fe82f1165c18cfcce2",
+        "Qwen3-TTS-12Hz-1.7B-Base-Q4_K_M.gguf": "9e4bb206ecb9430604b20eb37c0ecf3b37915c2ca2ad57deee826baf598b019f"
+      },
+      "source": {
+        "file": "Qwen3-TTS-12Hz-1.7B-Base-Q8_0.gguf",
+        "sha256": "ac7931aeb2e7aad1a6ed6602d353a5679c9d096b18ce8204ac730a8408d572e1",
+        "method": "llama-quantize --allow-requantize Q4_K_M 6",
+        "origin": "local"
+      }
+    },
     "asrProtocol": 1,
     "asrModelRevision": "e964315c3683c5c767418452ccce0819f455ac11",
     "asrProvider": "transcribe-gguf",
@@ -19,14 +32,14 @@
   "packages": [
     {
       "kind": "portable",
-      "file": "Scribely-1.0.13-win-x64-portable.zip",
-      "bytes": 843761674,
+      "file": "Scribely-1.0.17-win-x64-portable.zip",
+      "bytes": 876341962,
       "mirrors": {
         "github": "",
         "aliyunDrive": "",
         "xunleiDrive": ""
       },
-      "sha256": "85b274c208901e5659b319bd128c61a41f2182a5249bc25c18433a442af54824",
+      "sha256": "fa1c9fe7fa14a3a263de7468ebf5326f02533ff5adf19548d261fcfb2e9e623a",
       "volumes": []
     },
     {
@@ -39,6 +52,19 @@
         "xunleiDrive": ""
       },
       "sha256": "d4f5e4cbcb1fb3aed5e9a9742755c771b168a50373d8f3cca798614c4809b8fa",
+      "volumes": [],
+      "modelPackageVersion": "1.0.13"
+    },
+    {
+      "kind": "tts",
+      "file": "Scribely-1.0.17-tts-model.zip",
+      "bytes": 1433548486,
+      "mirrors": {
+        "github": "",
+        "aliyunDrive": "",
+        "xunleiDrive": ""
+      },
+      "sha256": "8b1acdbcbd1df3a7c435eae0c096fba550080a62aa217e1363316103a93d3814",
       "volumes": []
     }
   ],
@@ -49,11 +75,42 @@
   },
   "externalAssets": [],
   "githubAssets": [
-    "Scribely-1.0.13-win-x64-portable.zip",
+    "Scribely-1.0.17-win-x64-portable.zip",
     "Scribely-1.0.13-hymt3-model.zip",
+    "Scribely-1.0.17-tts-model.zip",
     "scribely-tutorial.mp4",
     "release.json",
     "SHA256SUMS.txt",
-    "RELEASE_NOTES.md"
-  ]
+    "RELEASE_NOTES.md",
+    "Scribely-1.0.0-arm64.dmg",
+    "Scribely-1.0.0-Hy-MT3.zip",
+    "Scribely-1.0.0-Qwen3-TTS.zip"
+  ],
+  "releaseTitle": "Scribely \u2014 Windows v1.0.17 & macOS v1.0.0",
+  "releaseVersion": "1.0.17",
+  "macos": {
+    "platform": "macos-arm64",
+    "version": "1.0.0",
+    "minimumOS": "14.0",
+    "packages": [
+      {
+        "kind": "dmg",
+        "file": "Scribely-1.0.0-arm64.dmg",
+        "bytes": 674751907,
+        "sha256": "11e4e3196cdaae26f3f6d7b42d6a8a1a832a806538d53c6c2cf8df7fd46c800b"
+      },
+      {
+        "kind": "hymt3",
+        "file": "Scribely-1.0.0-Hy-MT3.zip",
+        "bytes": 1322656569,
+        "sha256": "22c9e6fe2cbbdcd8e7173784707cdfa8131511ca86f51a34f374e262cb297c58"
+      },
+      {
+        "kind": "tts",
+        "file": "Scribely-1.0.0-Qwen3-TTS.zip",
+        "bytes": 1436451743,
+        "sha256": "8c1c797f48da06068d984878caae40af7f270071b10e90486701711dfd9fb08a"
+      }
+    ]
+  }
 }

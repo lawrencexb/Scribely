@@ -1,10 +1,26 @@
-# Scribely: Offline Live Captions, Speech-to-Text and Translation for Windows
+# Scribely · Windows & macOS
 
-**English** | [简体中文](README_CN.md)
+**English** | [简体中文](README_CN.md) · [Release notes / 发布说明](RELEASE_NOTES.md)
+
+### Windows v1.0.17 · Windows 11 x64
+
+- Application · [Scribely-1.0.17-win-x64-portable.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-win-x64-portable.zip) · 835.7 MiB
+- Translation (optional) · [Scribely-1.0.13-hymt3-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.13-hymt3-model.zip) · 1,259.8 MiB
+- Dubbing (optional) · [Scribely-1.0.17-tts-model.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.17-tts-model.zip) · 1,367.1 MiB
+
+### macOS v1.0.0 · Apple Silicon · macOS 14+
+
+- Application · [Scribely-1.0.0-arm64.dmg](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-arm64.dmg) · 643.5 MiB
+- Translation (optional) · [Scribely-1.0.0-Hy-MT3.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Hy-MT3.zip) · 1,261.4 MiB
+- Dubbing (optional) · [Scribely-1.0.0-Qwen3-TTS.zip](https://github.com/lawrencexb/Scribely/releases/download/v1.0.17/Scribely-1.0.0-Qwen3-TTS.zip) · 1,369.9 MiB
+
+Drag Scribely to Applications. Import each optional ZIP intact in Settings → Model Setup. [macOS installation and permissions](guides/macos_readme.md)
+
+## Windows user guide
 
 **Understand, record and revisit what you hear, on your own PC.**
 
-https://github.com/user-attachments/assets/658dd03e-201a-4fd3-ad30-9dac15df49e7
+[![Watch the tutorial on YouTube](images/quickstart/poster.jpg)](https://youtu.be/bqUe28QWlN0)
 
 Scribely is a portable Windows 11 app for offline live captions, local speech-to-text (ASR), real-time Chinese-English subtitle translation, and audio/video playback with synchronized transcripts. Use it for meeting transcription, course review and language learning; configure a summary model to generate AI meeting notes. The base package includes speech recognition and translation models, runs on CPU, and needs no separate runtime installation.
 
@@ -30,7 +46,7 @@ The portable ZIP includes Transcribe Nano ASR and Haidass and works independentl
 
 ## Video tutorial: Scribely in 92 seconds
 
-[Download the video (MP4)](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/scribely-tutorial.mp4) · [Chinese-English subtitles (SRT)](images/quickstart/scribely-tutorial.srt)
+[Watch the tutorial on YouTube](https://youtu.be/bqUe28QWlN0) · [Chinese-English subtitles (SRT)](images/quickstart/scribely-tutorial.srt)
 
 Edited from a real screen recording, with the empty right half and browser header cropped out, bilingual instructions and an original 138 BPM instrumental soundtrack. Some actions are sped up. Recognition output is shown as recorded; the interface may vary by version.
 
@@ -45,7 +61,7 @@ Edited from a real screen recording, with the empty right half and browser heade
 | 01:05 | Select and replay a recording in Saved Captions |
 | 01:14 | Open the separate video player with its transcript |
 
-Watch the embedded video near the top of this README. For offline playback, open Video tutorial in the app help page or the bundled `help.html`. The MP4 download remains available above.
+For offline playback, open Video tutorial in the app help page or the bundled `help.html`.
 
 ### Screenshots from the tutorial
 
@@ -110,6 +126,14 @@ A transcript alone cannot show how a presenter navigated a tool or explained a d
 System audio can include sound from other applications, not only the selected window. Protected video may not be capturable. Check the preview and silence unrelated audio before recording.
 
 ![视频与字幕 / Video and transcript](images/quickstart/06-video-playback.png)
+
+### Multilingual notebook
+
+Write notes in your preferred language. To use a note in another app, select the destination window and paste the text directly from the notebook.
+
+### Add a voice-over to a video
+
+Extract the optional Qwen3 TTS model ZIP alongside your portable installation so the two `Scribely` folders merge. Open the dubbing tool for your recording, choose a language and voice, and preview the narration before generating the dubbed video.
 
 ### AI meeting notes with summaries, decisions and action items
 
@@ -278,13 +302,3 @@ Models, inference runtimes and other dependencies have their own licenses. Prese
 
 
 When migrating from a Nemotron release, extract this release's portable ZIP and select Transcribe 2 Nano in Settings. Preserving the old ASR/plugin.json does not switch models. For a clean installation, extract the portable ZIP into a new folder; the Hy-MT3 add-on is optional.
-
-
-## Downloads
-
-[GitHub Releases](https://github.com/lawrencexb/Scribely/releases/latest) · [发布说明 / Release notes](RELEASE_NOTES.md)
-
-- [Portable: extract and run](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-win-x64-portable.zip) — 804.7 MiB
-- [Optional Hy-MT3 model](https://github.com/lawrencexb/Scribely/releases/download/v1.0.13/Scribely-1.0.13-hymt3-model.zip) — 1,259.8 MiB
-
-The portable ZIP works on its own. Hy-MT3 is optional; no merge script is needed.

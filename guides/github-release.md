@@ -1,5 +1,20 @@
 # 在 GitHub 发布 Scribely
 
+## Windows 与 macOS 联合发布
+
+在源码根目录运行以下命令。第一条只生成本地副本并校验，第二条只检查发布目录。
+
+```powershell
+.\scripts\Merge-PlatformReleases.ps1 -WindowsDirectory D:\scribely\Release\Win_Release1.0.17 -MacDirectory D:\scribely\Release\Mac_Release1.0 -ReleaseVersion 1.0.17
+.\scripts\Publish-GitHubRelease.ps1 -ReleaseDirectory .\artifacts\publication\Release -VerifyOnly
+```
+
+保持 Windows 发布根目录的文档与输入版本一致。Mac 目录应包含 DMG、两个 ZIP、三个同名 .sha256 和 macos_readme.md。合并时将校验值汇总到 SHA256SUMS.txt。更换版本时更新输入路径，已发布的标签使用新批次号。releaseVersion 是发布批次，version 和 macos.version 分别表示两个客户端版本。
+
+确认后将 -VerifyOnly 换为 -Draft，会向 main 写入文档和发布工作流并上传草稿，需要工作流写入权限。核对草稿后再通过 Actions 发布。下方为单独发布 Windows 的流程。
+
+## 单独发布 Windows
+
 目标：让访问者在仓库右侧看到 Releases，点击版本后看到发布说明，并能下载基础绿色包。当前方案不需要合并脚本：基础 ZIP 独立运行，Hy-MT3 ZIP 按需下载。
 
 ## 1. 准备仓库文件
@@ -26,7 +41,7 @@
 
 ## 4. 上传附件并正式发布
 
-在附件区拖入 `D:\scribely\Release` 内 `release.json` 的 `githubAssets` 字段列出的文件：
+在附件区拖入 `D:\scribely\Release\Release<版本号>` 内 `release.json` 的 `githubAssets` 字段列出的文件：
 
 - `Scribely-版本-win-x64-portable.zip`：普通用户必需，解压即用。
 - `Scribely-版本-hymt3-model.zip`：可选大模型。
@@ -55,9 +70,8 @@
 
 README 的 PNG/JPG 使用仓库相对路径；上传 `images` 后可正常显示。支持页面二维码也使用真实 JPG 文件，不再依赖 Base64。
 
-README 的 MP4 链接指向版本 Release 附件，标记为下载；不承诺它在 README 内嵌播放。软件内打开 `help.html` 可播放本地视频。
+中英文 README 和帮助页提供 [YouTube 视频教程](https://youtu.be/bqUe28QWlN0)。包内打开 `help.html` 可离线观看。
 
-要在 README 内直接显示播放器，可在 GitHub 支持附件的编辑框上传教程，复制生成的 `https://github.com/user-attachments/assets/...` 地址，单独一行粘贴到 README，预览确认后再提交；本地已有文件路径不能自行推导此地址。也可以把封面链接改为实际发布的 B 站或 YouTube 视频地址。
 
 可选网页版：Settings → Pages → Deploy from a branch → `main` / `(root)`。部署成功后以 GitHub 显示的实际站点地址加 `/help.html` 访问播放器，验证后再放进 README。私有仓库的 Pages 可用性和访问权限取决于账户方案，不应假定它已公开。
 
